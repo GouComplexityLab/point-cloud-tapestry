@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一步生花 · 纹序 | In Bloom · Turing Atelier</title>
+<style>
+* {box-sizing:border-box}
+:root {
+  --paper:#f4f3eb; --shell:#fffefa; --ink:#103c36; --muted:#536b63;
+  --copper:#a34a26; --line:#dce1d5; --serif:Georgia,STZhongsong,STSong,SimSun,serif;
+  --pad:clamp(18px,3.5vw,60px);
+}
+body {margin:0;color:var(--ink);background:var(--paper);font:15px/1.5 "Segoe UI","Microsoft Yahei",sans-serif}
+[hidden] {display:none!important}
+button,a {cursor:pointer;font:inherit;color:inherit;text-decoration:none;padding:0;background:none;border:0}
+a:hover,button:hover {color:var(--copper)}
+:focus-visible {outline:2px solid var(--copper);outline-offset:3px}
+svg {width:18px;height:18px;stroke:currentColor;stroke-width:1.7;fill:none;flex:none;stroke-linecap:round;stroke-linejoin:round}
+.row,button,a {display:flex;align-items:center;gap:8px}
+header {border-bottom:1px solid var(--line);background:var(--shell)}
+header>div,main {width:min(100%,1540px);margin:auto;padding-inline:var(--pad)}
+header>div {height:76px}
+.brand {margin-right:auto;gap:10px}
+#mark {width:43px;height:43px}
+.brand b {display:block;font:normal 24px/1.1 var(--serif);letter-spacing:.17em}
+.brand small {display:block;font:600 9px/1.5 "Segoe UI",sans-serif;letter-spacing:.21em}
+:lang(en) .brand b {letter-spacing:-.04em;font-size:26px}
+:lang(en) .brand small {letter-spacing:.4em}
+#lang {padding:10px 14px;font-size:14px}
+#studio {background:var(--ink);color:white;gap:16px;padding:11px 18px;border-radius:7px;font-size:14px}
+#studio:hover {background:#265a50}
+.mast {justify-content:space-between;align-items:flex-end;margin:clamp(22px,4.2vh,46px) 0 18px}
+.label {color:var(--copper);font:600 11px/1.5 "Segoe UI",sans-serif;letter-spacing:.17em;gap:10px}
+.label::before {content:"";background:currentColor;width:32px;height:1px}
+h1 {font:normal clamp(34px,3.1vw,48px)/1.1 var(--serif);margin:10px 0 0;letter-spacing:.09em}
+:lang(en) h1 {letter-spacing:-.035em}
+nav {border-bottom:1px solid #cbd3c5;gap:clamp(16px,2vw,38px)!important}
+nav a {font-size:14px;color:var(--muted);padding:10px 1px;margin-bottom:-1px;border-bottom:2px solid transparent}
+nav a[aria-current] {color:var(--ink);font-weight:600;border-bottom-color:var(--copper)}
+.screen {display:grid;grid-template-columns:minmax(0,1fr) clamp(290px,24vw,365px);border-radius:15px;
+  background:var(--shell);box-shadow:0 8px 32px #2534250b;overflow:hidden}
+.stage {position:relative;background:#f7f8ed;aspect-ratio:16/9;width:100%;align-self:center;display:flex;justify-content:center}
+.stage.tall {background:repeating-radial-gradient(ellipse 70% 140% at 5% 30%,#a3b8aa26 0 1px,transparent 2px 27px),linear-gradient(110deg,#f6f2dc,#d7eade)}
+video {display:block;width:100%;height:100%;object-fit:contain;background:#101d18;max-width:100%}
+.tall video {width:auto;aspect-ratio:9/16}
+.short video {aspect-ratio:3/4}
+video:fullscreen {width:100%;height:100%;background:#101d18}
+#error {position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:var(--paper);padding:22px;text-align:center}
+aside {display:flex;flex-direction:column;padding:clamp(15px,1.85vw,32px) clamp(16px,1.65vw,28px);gap:9px}
+.sideTitle {justify-content:space-between}
+h2 {font:normal clamp(19px,1.6vw,25px)/1.45 var(--serif);margin:0}
+.sideTitle span {font-size:12px;color:var(--muted)}
+#chapters {display:grid;grid-template-rows:repeat(5,1fr);flex:1}
+.look {border-top:1px solid var(--line);gap:clamp(10px,1vw,18px);text-align:left;padding:6px 0}
+.look:hover,.look[aria-current] {color:var(--copper)}
+.look .photo {width:clamp(48px,4.4vw,78px);aspect-ratio:1;border-radius:50%;background-size:310%;background-position:0 18%;flex:none}
+.look:hover .photo,.look[aria-current] .photo {outline:2px solid var(--copper);outline-offset:2px}
+.look b {font:normal 19px/1.35 var(--serif)}
+.look small {display:flex;align-items:center;gap:6px;color:var(--muted);font-size:12px}
+.look small::before {content:"";width:9px;height:9px;background:var(--color);border-radius:50%;border:1px solid #103c362e}
+time {font-size:12px;font-variant-numeric:tabular-nums;color:var(--muted);margin-left:auto}
+.look[aria-current] time {color:var(--copper);font-weight:600}
+.info {margin-top:15px;font-size:14px;justify-content:space-between;gap:18px;flex-wrap:wrap}
+#details {display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 15px;color:var(--muted);font-variant-numeric:tabular-nums}
+#specs {white-space:nowrap}
+.info a {padding-block:5px}
+footer.row {margin:clamp(18px,4vh,48px) 0 24px;padding-top:18px;border-top:1px solid #d7dccf;
+  color:var(--muted);font-size:13px;justify-content:space-between;flex-wrap:wrap}
+footer a {text-decoration:underline;text-underline-offset:4px}
+@media(max-height:800px) and (min-width:1000px) {
+  header>div {height:64px}
+  main {max-width:calc(164vh + 100px)}
+  .mast {margin:18px 0 14px}
+  h1 {font-size:32px;margin-top:7px}
+  .info {margin-top:10px}
+  footer.row {margin:16px 0;padding-top:12px}
+}
+@media(max-width:1080px) {
+  aside {padding:13px 16px;gap:5px}
+  .look {padding:5px 0}
+  .look .photo {width:42px}
+  .look b {font-size:17px}
+  .screen {grid-template-columns:minmax(0,1fr) 250px}
+}
+@media(max-width:920px) {
+  header>div {height:68px}
+  .screen {grid-template-columns:1fr}
+  .stage.tall {aspect-ratio:auto;height:clamp(355px,57svh,630px)}
+  aside {padding:18px;gap:12px}
+  #chapters {grid-template-columns:repeat(5,1fr);grid-template-rows:auto}
+  .look {flex-direction:column;gap:6px;padding:6px 0;border:none;text-align:center}
+  .look .photo {width:clamp(45px,10vw,74px)}
+  .look small {justify-content:center}
+  time {margin:0}
+}
+@media(max-width:680px) {
+  :root {--pad:16px}
+  .brand {gap:6px}
+  #mark {width:33px;height:33px}
+  .brand b,:lang(en) .brand b {font-size:20px}
+  .brand small {font-size:7px}
+  #studio {padding:9px 11px;gap:6px;font-size:13px}
+  #lang {padding:10px 6px;gap:4px;font-size:13px}
+  .mast {align-items:stretch;flex-direction:column;margin:22px 0 14px;gap:10px}
+  .label {font-size:10px}
+  nav {justify-content:space-between;gap:3px!important}
+  nav a {font-size:13px;letter-spacing:0}
+  aside {padding:14px 10px}
+  .sideTitle {padding-inline:5px}
+  .look b {font-size:15px}
+  .look small {font-size:11px}
+  .look small::before {display:none}
+  :lang(en) .look small {max-width:5em;margin:auto;min-height:2.7em;font-size:11px;line-height:1.22}
+  .info {font-size:12px;gap:6px;line-height:1.4}
+  .info div {gap:12px}
+  .info svg {width:15px;height:15px}
+  footer.row {font-size:12px;gap:10px}
+}
+@media(max-width:380px) {
+  .brand small {letter-spacing:.04em}
+  .label {font-size:9px;letter-spacing:.12em}
+  #lang svg,#studio svg {display:none}
+  nav a {font-size:12px}
+  :lang(en) .look b {font:12px/1.4 Georgia,serif}
+  :lang(en) .look small {font-size:10px}
+  .look .photo {width:39px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="row">
+    <div class="row brand">
+      <svg id="mark" viewBox="-25 -25 50 50" aria-hidden="true"></svg>
+      <div><b data-copy="纹序|Turing">纹序</b><small data-copy="TURING ATELIER|ATELIER">TURING ATELIER</small></div>
+    </div>
+    <a id="lang" href="#en">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></svg>
+      <span data-copy="English|中文">English</span>
+    </a>
+    <a id="studio" href="纹序·中文工作室.html">
+      <span data-copy="进入设计工作室|Open studio">进入设计工作室</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+    </a>
+  </div>
+</header>
+<main>
+  <div class="mast row">
+    <div>
+      <div class="label row">CAMPAIGN FILM</div>
+      <h1 data-copy="一步生花|In Bloom">一步生花</h1>
+    </div>
+    <nav class="row" aria-label="影片">
+      <a href="#zh" data-copy="中文横版|Chinese">中文横版</a>
+      <a href="#en" data-copy="英文横版|English">英文横版</a>
+      <a href="#vertical" data-copy="中文竖版|Portrait · ZH">中文竖版</a>
+      <a href="#breeze" data-copy="点云与微风|Turn &amp; breeze">点云与微风</a>
+    </nav>
+  </div>
+  <div class="screen">
+    <div class="stage">
+      <video controls playsinline preload="metadata" poster="media/cover-zh.jpg" aria-label="一步生花"></video>
+      <div id="error" hidden data-copy="无法载入影片。请保留同目录的 media 文件夹，或使用下方链接下载影片。|Unable to load the film. Keep the media folder next to this page, or download the clip below."></div>
+    </div>
+    <aside>
+      <div class="sideTitle row">
+        <h2 data-copy="五款造型|Five looks">五款造型</h2>
+        <span data-copy="选择造型跳转|Jump to a look">选择造型跳转</span>
+      </div>
+      <div id="chapters"></div>
+    </aside>
+  </div>
+  <div class="row info">
+    <span id="details"><span id="clipTitle"></span> <span id="specs"></span></span>
+    <div class="row" style="column-gap:18px">
+      <a download id="cover">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8" cy="9" r="1.5"/><path d="m3 18 6-5 4 3 4-4 4 4"/></svg>
+        <span data-copy="下载封面|Save cover"></span>
+      </a>
+      <a download id="download">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 15v4q0 2 2 2h14q2 0 2-2v-4"/></svg>
+        <span data-copy="下载影片|Save film"></span>
+      </a>
+    </div>
+  </div>
+  <footer class="row">
+    <span data-copy="二十二号苟博士出品 · 影片中的五位成年虚拟模特由 AI 生成。|A Dr. Gou No. 22 Production · The film features five AI-generated adult models."></span>
+    <a href="media/credits.txt" target="_blank" rel="noopener" data-copy="制作与授权|Credits and licensing"></a>
+  </footer>
+</main>
+<noscript><a href="media/bloom-zh.mp4">一步生花</a><a href="media/bloom-en.mp4">In Bloom</a></noscript>
+<script>
+'use strict';
+const $ = selector => document.querySelector(selector);
+const video = $('video');
+const tabs = [...document.querySelectorAll('nav a')];
+const openingSeconds = 8, lookSeconds = 5, campaignSeconds = 39;
+const lookStart = i => openingSeconds + i * lookSeconds;
+const clock = seconds => '00:' + String(seconds).padStart(2,'0');
+const looks = [
+  ['青岚|Qinglan','鎏金孔雀|Gilded Peacock','#105044'],
+  ['知夏|Zhixia','瓷上青|Porcelain Blue','#96bdd6'],
+  ['晚棠|Wantang','绯霞|Crimson Haze','#992e36'],
+  ['如澈|Ruche','月蚀|Lunar Eclipse','#202126'],
+  ['星遥|Xingyao','紫晶流金|Gilded Amethyst','#744f83']
+];
+const clips = [
+  ['bloom-zh','cover-zh','1920 × 1080','一步生花 · 中文横版|In Bloom · Chinese'],
+  ['bloom-en','cover-en','1920 × 1080','一步生花 · 英文横版|In Bloom · English'],
+  ['bloom-vertical','cover-vertical','1080 × 1920','一步生花 · 中文竖版|In Bloom · Chinese portrait'],
+  ['breeze',null,'1080 × 1440','从点云到布面 · 微风旋转（无声）|From point cloud to fabric · Silent study']
+];
+$('#mark').innerHTML = Array.from({length:12},(_,i) =>
+  '<ellipse rx="6.6" ry="13.2" cy="-9.8" stroke="#b1572b" stroke-width="1.35" transform="rotate('+i*30+')"/>'
+).join('') + '<circle r="3.7" stroke="none" fill="#a14420"/>';
+let en = false, active = -1;
+const tr = value => value.split('|')[en ? 1 : 0];
+function markChapter() {
+  const t = video.currentTime;
+  const i = active===3 || t<openingSeconds || t>=lookStart(looks.length)
+    ? -1 : Math.floor((t-openingSeconds)/lookSeconds);
+  [...$('#chapters').children].forEach((button,j) => {
+    if (i===j) button.setAttribute('aria-current','true');
+    else button.removeAttribute('aria-current');
+  });
+}
+function jump(i) {
+  if (active===3) {
+    location.hash = en ? 'en' : 'zh';
+    render();
+  }
+  video.currentTime = lookStart(i);
+  markChapter();
+  video.play().catch(() => {});
+  video.scrollIntoView({block:'nearest'});
+}
+function render() {
+  const hash = location.hash.slice(1);
+  en = ['en','en-vertical','en-breeze'].includes(hash);
+  const routes = ['zh','en',en?'en-vertical':'vertical',en?'en-breeze':'breeze'];
+  const index = Math.max(0,routes.indexOf(hash));
+  document.documentElement.lang = en ? 'en' : 'zh-CN';
+  document.title = tr('一步生花 · 纹序|In Bloom · Turing Atelier');
+  $('#lang').href = '#' + (index < 2 ? (en?'zh':'en') : (en?'':'en-') + (index===2?'vertical':'breeze'));
+  $('#studio').href = en ? 'Turing Atelier · English.html' : '纹序·中文工作室.html';
+  document.querySelectorAll('[data-copy]').forEach(el => el.textContent=tr(el.dataset.copy));
+  $('nav').setAttribute('aria-label', tr('影片|Films'));
+  tabs.forEach((a,i) => {
+    a.href = '#'+routes[i];
+    if (i===index) a.setAttribute('aria-current','page');
+    else a.removeAttribute('aria-current');
+  });
+  const [film,cover,res,title] = clips[index];
+  const short = index===3;
+  $('#clipTitle').textContent = tr(title);
+  $('#specs').textContent = clock(short ? openingSeconds : campaignSeconds)+'　·　'+res;
+  $('#download').href = 'media/'+film+'.mp4';
+  $('#cover').hidden = !cover;
+  if (cover) $('#cover').href = 'media/'+cover+'.jpg';
+  if (index!==active) {
+    active = index;
+    video.pause();
+    $('#error').hidden = true;
+    $('.stage').className = 'stage' + (index>1?' tall':'') + (short?' short':'');
+    if (cover) video.poster = $('#cover').href;
+    else video.removeAttribute('poster');
+    video.preload = short?'auto':'metadata';
+    video.src = $('#download').href;
+  }
+  video.setAttribute('aria-label',tr(title));
+  $('#chapters').replaceChildren(...looks.map(([name,palette,color],i) => {
+    const button = document.createElement('button');
+    const time = clock(lookStart(i));
+    button.className = 'look';
+    button.style.setProperty('--color',color);
+    button.title = tr(name)+' · '+tr(palette)+' · '+time;
+    button.innerHTML = '<span class="photo"></span><span><b>'+tr(name)+'</b><small>'+tr(palette)+'</small></span><time>'+time+'</time>';
+    button.firstChild.style.backgroundImage = 'url("media/look0'+(i+1)+'.png")';
+    button.onclick = () => jump(i);
+    return button;
+  }));
+  markChapter();
+}
+video.addEventListener('timeupdate',markChapter);
+video.addEventListener('seeked',markChapter);
+video.addEventListener('error',() => $('#error').hidden = false);
+window.addEventListener('hashchange',render);
+render();
+</script>
+</body>
+</html>
