@@ -1,0 +1,41 @@
+一步生花  /  IN BLOOM
+二十二号苟博士出品  /  A Dr. Gou No. 22 Production
+
+文件  /  Media
+breeze.mp4          00:08   1080 × 1440   旋转与微风 · 无声  /  Turn in the breeze · silent
+bloom-zh.mp4        00:39   1920 × 1080   中文横版  /  Chinese, landscape
+bloom-en.mp4        00:39   1920 × 1080   英文横版  /  English, landscape
+bloom-vertical.mp4  00:39   1080 × 1920   中文竖版  /  Chinese, portrait
+cover-zh.jpg, cover-en.jpg, cover-vertical.jpg   各版影片封面  /  Matching cover frames
+look01.png – look05.png     1536 × 1024   定妆照  /  Styling triptychs
+
+时间与造型  /  Running order
+00:00–00:08  鎏金孔雀 · 从点云到布面，迎风旋转一周  /  Gilded Peacock · One turn from points to fabric
+00:08–00:13  01  青岚  新中式    鎏金孔雀  /  Qinglan · Modern Chinese · Gilded Peacock
+00:13–00:18  02  知夏  轻法式    瓷上青    /  Zhixia · Parisian chic · Porcelain Blue
+00:18–00:23  03  晚棠  海派复古  绯霞      /  Wantang · Shanghai retro · Crimson Haze
+00:23–00:28  04  如澈  都会极简  月蚀      /  Ruche · Urban minimalism · Lunar Eclipse
+00:28–00:33  05  星遥  鎏金晚宴  紫晶流金  /  Xingyao · Evening glamour · Gilded Amethyst
+00:33–00:37  五套造型同框  /  All five looks
+00:37–00:39  片名与署名  /  Title and credit
+
+影像与音乐  /  Picture and sound
+开场从「纹序·中文工作室.html」录制，选用一步裙、Brusselator 模型和鎏金孔雀配色。先显示旋转的点云，约第 3 秒平滑过渡到布面，裙摆随微风起伏。工作室以 90 Hz 模拟布料运动，每 3 步录制 1 帧。8 秒开场共 240 帧，三部宣传片均为 39 秒、每秒 30 帧。
+The opening was recorded in Turing Atelier (纹序·中文工作室.html) with the pencil skirt, the Brusselator model and the Gilded Peacock palette. The rotating point cloud transitions into printed fabric around the third second as the hem moves in the breeze. The studio simulates cloth at 90 Hz and records every third step, producing 240 frames in eight seconds. Each campaign film runs for 39 seconds at 30 fps.
+
+五位虚构成年模特的定妆照由本项目使用 OpenAI 图像生成工具制作。影片以推拉、裁切与转场呈现定妆照，第五套造型为紫晶流金。定妆图与计算出的印花可能存在细节差异。调整工作室参数不会改动这些定妆照和影片。
+The five portraits depict fictional adult models created for this project with OpenAI image generation. The film uses camera moves, crops and transitions on these stills. The fifth look features Gilded Amethyst. Print details in the portraits may differ from the simulated pattern. Changing the studio settings leaves the portraits and films unchanged.
+
+三个版本共用扩展到 39 秒的原创配乐《风起·五韵》，节拍为 120 BPM。部分合成乐器来自本项目《五韵·聚光》。风声和乐器均由程序合成。
+All three films use the 39-second arrangement of the project's original 120 BPM score, 风起·五韵. It reuses some synthesized instruments from 五韵·聚光. Both the music and the wind effects were synthesized for the project.
+
+裙型来源与改动  /  Garment source and changes
+Pencil Skirt by vinish.dev
+https://vinish.dev/free-3d-models/pants-shorts-and-skirts#pencil-skirt
+CC BY 4.0  ·  https://creativecommons.org/licenses/by/4.0/
+本项目对原裙型重新塑形、处理后开衩、采样点云、计算反应扩散印花并模拟布料运动。此许可针对原始裙型。公开展示时请随作品保留原作署名、链接、许可和改动说明。
+Adaptations include reshaping, the back vent, point-cloud sampling, reaction–diffusion prints and cloth simulation. This licence applies to the source skirt. Please include the attribution, source and licence links, and modification notes when sharing.
+
+发布副本  /  Web distribution
+三部宣传片保留原剪辑、分辨率、帧率与配乐，视频轨为便于上传而重新编码。中英文 README 的动态预览按原速播放 39 秒，分辨率为 768 × 432，每秒 10 帧，无声。点击预览可获取带配乐的 MP4。
+The video streams were re-encoded for upload, preserving the edit, resolution, frame rate and score. The Chinese and English README previews run silently at the original speed for 39 seconds at 768 × 432 and 10 fps. Click either preview for the MP4 with music.
