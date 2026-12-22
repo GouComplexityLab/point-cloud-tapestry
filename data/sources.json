@@ -1,0 +1,46 @@
+[
+  {
+    "id": "pencil",
+    "archive_source": "半身裙——一步裙/data/points.npy",
+    "raw_model_sha256": "7e57c3587c3312dcfb0284638f2e90e2b8ef3abdba102c96c32043685d13f4fd",
+    "source_count": 3200000,
+    "credit": "Pencil Skirt by vinish.dev (https://vinish.dev/free-3d-models/pants-shorts-and-skirts#pencil-skirt). CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Adapted geometry, point sampling, RD pattern, textiles and draping.",
+    "display_points": 30000,
+    "sample": "pencil.ply",
+    "sample_points": 80000,
+    "sample_sha256": "1ddde408ede7ac412152d462c59a42de5b0d0e2ce4c2fdb7abfaf99b44113209"
+  },
+  {
+    "id": "denim",
+    "archive_source": "100个／种裙子/items/003/cloud.npz",
+    "raw_model_sha256": "db5dd4a2c766658d5b2a1ca8d58ecfe7e7321d8435039419f2ef6cb6733e3ca2",
+    "source_count": 3200000,
+    "credit": "A-Line Denim Skirt by vinish.dev (https://vinish.dev/free-3d-models/pants-shorts-and-skirts#a-line-denim-skirt). CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Adapted geometry, point sampling, RD pattern, textiles and draping.",
+    "display_points": 30000,
+    "sample": "denim.ply",
+    "sample_points": 80000,
+    "sample_sha256": "38ab8e380dc44cea8a544dc9344c6d33771790857d9db9ecbf7199cb98cf085d"
+  },
+  {
+    "id": "pleats",
+    "archive_source": "100个／种裙子/items/016/cloud.npz",
+    "raw_model_sha256": "285fca9616e17f73d360b6d1345a37ca2ad7c2ea5c70e8726a957ec573c45d1b",
+    "source_count": 3200000,
+    "credit": "Pleated Plaid Skirt by vinish.dev (https://vinish.dev/free-3d-models/pants-shorts-and-skirts#pleated-plaid-skirt). CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Adapted geometry, point sampling, RD pattern, textiles and draping.",
+    "display_points": 30000,
+    "sample": "pleats.ply",
+    "sample_points": 80000,
+    "sample_sha256": "0237e4a9fc67f45156ad2b417082852cd96c3c43698b0dedb96a9ad96239da4c"
+  },
+  {
+    "id": "maxi",
+    "archive_source": "100个／种裙子/items/094/cloud.npz",
+    "raw_model_sha256": "99bf7ad9faa0a1b0da7fa864f684be64aab4a4dd9dfe9d54cdcd7a27adef154f",
+    "source_count": 3200000,
+    "credit": "Long Maxi Skirt by Mint (mint.gg) (https://mint.gg/free-3d-models/long-maxi-skirt). CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ . Adapted geometry, point sampling, RD pattern, textiles and draping.",
+    "display_points": 30000,
+    "sample": "maxi.ply",
+    "sample_points": 80000,
+    "sample_sha256": "4a81a5729134dad99b1cc5dfafeb7ad58f4a526751fd81c8e754c9c0ab2438ec"
+  }
+]
