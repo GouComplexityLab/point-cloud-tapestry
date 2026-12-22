@@ -1,0 +1,84 @@
+{
+  "films": [
+    {
+      "name": "breeze.mp4",
+      "seconds": 8,
+      "frames": 240,
+      "size": "1080x1440",
+      "fps": 30,
+      "codec": "H.264",
+      "bytes": 21721338,
+      "sha256": "a7d9ffc875fb3f86451027db803e68055cefb036794065c9e635e66550eab753",
+      "audio": false
+    },
+    {
+      "name": "bloom-zh.mp4",
+      "seconds": 39,
+      "frames": 1170,
+      "size": "1920x1080",
+      "fps": 30,
+      "codec": "H.264",
+      "bytes": 23360940,
+      "sha256": "f6108fe3b1a7179cb62fbadb81f0986fd9119035fe58e386153246dff6850df8",
+      "audio": true,
+      "lufs": -14.0,
+      "peak_db": -2.2,
+      "audio_sha256": "SHA256=b10d83a62d1929a5fd1dd9eeedb4894b657c627bb95d9cacb73c238c823bef73"
+    },
+    {
+      "name": "bloom-en.mp4",
+      "seconds": 39,
+      "frames": 1170,
+      "size": "1920x1080",
+      "fps": 30,
+      "codec": "H.264",
+      "bytes": 23350016,
+      "sha256": "ebffdbe77f74f28dd877cf5d67ad5a59606c8bb73b412dd9f4e790d1496a30a7",
+      "audio": true,
+      "lufs": -14.0,
+      "peak_db": -2.2,
+      "audio_sha256": "SHA256=b10d83a62d1929a5fd1dd9eeedb4894b657c627bb95d9cacb73c238c823bef73"
+    },
+    {
+      "name": "bloom-vertical.mp4",
+      "seconds": 39,
+      "frames": 1170,
+      "size": "1080x1920",
+      "fps": 30,
+      "codec": "H.264",
+      "bytes": 23274986,
+      "sha256": "5c16bd5a4d173e5a1463c9b5d5659d5dc70fbb7083cf38ab4f8613dcaea938b8",
+      "audio": true,
+      "lufs": -14.0,
+      "peak_db": -2.2,
+      "audio_sha256": "SHA256=b10d83a62d1929a5fd1dd9eeedb4894b657c627bb95d9cacb73c238c823bef73"
+    }
+  ],
+  "stills": [
+    {
+      "name": "look01.png",
+      "bytes": 2032225,
+      "sha256": "269d643d9d567c817594c70fa58cf7a942883ed74d37edfa2dde678b047be41c"
+    },
+    {
+      "name": "look02.png",
+      "bytes": 1992671,
+      "sha256": "f67628e881035360ceae207116e9f62f845fed80830530609f84c59a26156b70"
+    },
+    {
+      "name": "look03.png",
+      "bytes": 2060341,
+      "sha256": "b255d21675c7ac52ba5dc81851a24b5ea96ef0384ba544afcf28dba23f9af2ab"
+    },
+    {
+      "name": "look04.png",
+      "bytes": 2224418,
+      "sha256": "3f238b1b323952e48105aa4d42a4692038c0f057e4127dc9d8ab75f431de41a0"
+    },
+    {
+      "name": "look05.png",
+      "bytes": 2880809,
+      "sha256": "58ee2ce0420cecf5d4beb5337fcae6e1835fb6b86024cb0a3599754d851aee33"
+    }
+  ]
+}

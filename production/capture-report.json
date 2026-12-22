@@ -1,0 +1,66 @@
+{
+  "source": "纹序·中文工作室.html",
+  "sha256": "62e5a729a671458fe4553b2dea8f71869245a7d230f64e4208c8b05337da279d",
+  "renderer": {
+    "webgl": true,
+    "look": "鎏金孔雀",
+    "printFrame": 20,
+    "model": "brussel",
+    "shape": 0,
+    "seed": 3071,
+    "finish": 0,
+    "mesh": [
+      96,
+      64
+    ]
+  },
+  "format": "RGBA PNG",
+  "frame_px": [
+    1080,
+    1440
+  ],
+  "render_px": [
+    2160,
+    2880
+  ],
+  "fps": 30,
+  "frames": 240,
+  "duration_s": 8,
+  "opening": {
+    "point_samples": 30000,
+    "point_begin_s": 0,
+    "transition_s": [
+      2.4,
+      3.6
+    ],
+    "fabric_end_s": 8,
+    "method": "UV sweep on shared 3D drape"
+  },
+  "native_cloth_hz": 90,
+  "softness_pct": 93,
+  "peak_wind_pct": 82.7,
+  "cycles_preroll": 2,
+  "azimuth_deg": [
+    18.91,
+    -341.09
+  ],
+  "scale_px_per_m": 2002,
+  "exposure_gain": 1.09,
+  "union_box_px": [
+    65,
+    86,
+    1018,
+    1382
+  ],
+  "height_px": [
+    1229,
+    1292
+  ],
+  "peak_displacement_mm": 123.112,
+  "waist_motion_mm": 0,
+  "max_step_including_seam_mm": 23.4566,
+  "loop_mismatch_mm": 0.01728,
+  "alpha_verified": true,
+  "no_clipping": true,
+  "webgl_errors": []
+}
