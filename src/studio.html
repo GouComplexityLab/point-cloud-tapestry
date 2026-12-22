@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="@@LANG"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@@TITLE</title>
+<style>@@STYLE</style>
+</head><body>
+<header>
+<button id="brand" aria-label="Turing Atelier"><svg viewBox="-25 -25 50 50" id="mark"></svg><span><b data-t="纹序|Turing"></b><small data-t="TURING ATELIER|ATELIER"></small></span></button>
+<nav>
+<button data-tab="studio" class="sel" data-t="设计工作室|Studio"></button>
+<button data-tab="gallery" data-t="定妆画册|Lookbook"></button>
+<button data-tab="cinema" data-t="影片展映|Films"></button>
+</nav>
+<div class="actions">
+<button class="bare" id="help" data-icon="help" data-tip="使用说明与来源|Guide & credits"></button>
+<button class="bare" id="lang" data-icon="globe"><span data-t="EN|中文"></span></button>
+<button class="primary" id="export" data-icon="save"><span data-t="导出作品|Export"></span><i data-icon="down"></i></button>
+<div id="outputs" popover="manual" class="pop">
+<button id="offline" data-icon="box" data-t="交互网页 · HTML|Interactive HTML"></button>
+<button id="save" data-icon="image" data-t="当前画面 · PNG|Snapshot · PNG"></button>
+<button id="pose" data-icon="cube" data-t="裙装造型 · GLB|Draped skirt · GLB"></button>
+<button id="print" data-icon="swatch" data-t="展开印花 · PNG|Print map · PNG"></button>
+<button id="cloudOut" data-icon="dots" data-t="表面点与场值 · PLY|Samples + field · PLY"></button>
+</div></div>
+</header>
+<main id="studio">
+<section id="stage">
+<div id="underlay"><svg id="contours" viewBox="-360 -360 720 720"></svg><div id="shadow"></div></div>
+<div id="viewport"><canvas id="canvas" tabindex="0" data-tip="拖动布面或旋转视角|Drag fabric or turn view"></canvas><span id="handle" hidden></span></div>
+<div id="plateTitle" class="plate"><div class="over"><i></i><span id="edition"></span></div><h1 id="name"></h1><em id="subtitle"></em></div>
+<div class="segment" id="modes">
+<button data-mode="0" data-t="布面|Fabric"></button><button data-mode="1" data-t="点云|Points"></button><button data-mode="2" data-t="浓度场|Field"></button>
+</div>
+<div id="scaleKey" hidden><small id="fieldRange"></small><span></span></div>
+<div id="zoomTools">
+<button id="expand" data-tip="专注模式|Focus view" data-icon="expand"></button>
+<button id="zoomIn" data-icon="plus" data-tip="放大|Zoom in"></button>
+<button id="zoomOut" data-icon="minus" data-tip="缩小|Zoom out"></button>
+<button id="restore" data-icon="reset" data-tip="复位布料与视角|Reset cloth & camera"></button>
+</div>
+<div class="bottom">
+<div id="hint"><i data-icon="hand"></i><span id="tipText"></span></div>
+<div id="toolbar">
+<button class="play" id="play" data-tip="播放或暂停斑图演化|Play or pause pattern growth"></button>
+<div class="movie"><span data-t="斑图演化|Growth"></span><input type="range" min="0" max="20" id="time" data-tip="演化时间轴|Simulation timeline"><output id="counter"></output></div>
+<b class="division"></b>
+<button id="rotate" data-icon="orbit" data-t="自转|Spin"></button>
+<button id="breeze" data-icon="wind" data-t="微风|Breeze"></button>
+<button id="tune" data-icon="settings" data-tip="布料、风力与背景|Fabric, wind & scene"></button>
+</div>
+</div>
+<div id="tuning" class="pop" popover="manual">
+<div class="row"><strong data-t="布料与场景|Fabric & scene"></strong><button data-icon="close" data-tip="关闭|Close" data-hide="tuning"></button></div>
+<label for="wind"><span data-t="风力|Wind"></span><output id="windOut"></output></label><input type="range" min="0" max="100" value="0" id="wind">
+<label for="soft"><span data-t="柔软度|Softness"></span><output id="softOut"></output></label><input type="range" min="5" max="100" value="72" id="soft">
+<label for="area"><span data-t="抓取半径|Grip radius"></span><output id="areaOut"></output></label><input type="range" min="18" max="84" value="49" id="area">
+<div class="row"><label><input type="checkbox" id="keep"> <span data-t="松手后保持拉伸|Pin the fold"></span></label><button id="release" class="link" data-t="松开|Release"></button></div>
+<div class="row"><button id="dark" data-icon="moon" data-t="深色背景|Dark set"></button><button id="back" data-t="看背面|Back view"></button></div>
+</div>
+</section>
+<aside id="panel">
+<div class="panelhead"><h2 data-t="设计参数|Design settings"></h2><button id="reset" class="link" data-icon="reset" data-t="重置|Reset"></button></div>
+<section>
+<h3><b>01</b><span data-t="裙装点云|Skirt point cloud"></span></h3>
+<div class="flex">
+<button class="picker" id="garment"><i id="shapeIcon"></i><span><strong id="shapeName"></strong><small id="count"></small></span><i data-icon="down"></i></button>
+<button id="upload" data-icon="upload" data-tip="导入本地点云|Import a local cloud"></button>
+</div>
+<div class="pop options" id="shapes" popover="manual"></div>
+</section>
+<section>
+<h3><b>02</b><span data-t="反应扩散模型|Reaction–diffusion"></span><button id="math" class="link" data-icon="info" data-tip="查看模型方程|View equations"></button></h3>
+<button class="picker" id="reaction"><i id="modelIcon"></i><span><strong id="modelName"></strong><small id="modelDesc"></small></span><i data-icon="down"></i></button>
+<div class="pop options" id="models" popover="manual"></div>
+<div class="lineitem"><label for="density" data-t="斑纹密度|Density"></label><input id="density" type="range" min="65" max="155" step="5" value="100"><output id="densityOut">1.00×</output></div>
+<div class="lineitem"><label for="seed" data-t="随机种子|Seed"></label><div class="seedbox"><input type="number" min="1" max="999999" id="seed" value="3071"><button id="dice" data-icon="dice" data-tip="更换随机种子|New seed"></button></div></div>
+</section>
+<section>
+<h3><b>03</b><span data-t="渲染与配色|Finish & palette"></span></h3>
+<div id="finishes" class="segment"><button data-f="0" data-t="缎面|Satin"></button><button data-f="1" data-t="哑光|Matte"></button><button data-f="2" data-t="珠光|Pearl"></button></div>
+<div id="swatches"></div>
+<div class="row meta"><span id="palName"></span><div id="chips"></div></div>
+</section>
+<div class="submit">
+<button id="run" class="primary"><i data-icon="spark"></i><span id="runText"></span><i data-icon="arrow"></i></button>
+<small id="runNote"></small>
+</div>
+</aside>
+</main>
+<main hidden id="gallery" class="sub"></main>
+<main hidden id="cinema" class="sub"></main>
+<dialog id="dialog"><button class="x" data-icon="close" data-tip="关闭|Close" id="close"></button><div id="inside"></div></dialog>
+<div id="notice" role="status" hidden></div>
+<script type="application/json" id="saved">null</script>
+<script type="text/plain" id="solver">@@SOLVE</script>
+<script>@@INPUT
+@@DATA</script>
+<script>@@APP</script>
+</body></html>
